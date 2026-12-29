@@ -1,6 +1,7 @@
 ﻿# Lý Tuấn Nghi (`lytuannghi`)
 
-Undergraduate student in **Electronics & Telecommunications / Integrated Circuit Design** focusing on **Memory Controllers, Digital VLSI (RTL-to-GDSII), and Bare-Metal Embedded Systems**.
+Electronics & Telecommunications undergraduate (**HCMUS, VNU-HCM**) pursuing **Digital IC Design & Verification** internships.  
+I design and verify hardware across the stack — from cycle-accurate **LPDDR4 memory scheduling** (`C++` / `DRAMsim3` / `gem5`) and **SkyWater 130nm full-custom GDSII** to **bare-metal STM32 firmware & 2-layer PCBs**.
 
 ---
 
